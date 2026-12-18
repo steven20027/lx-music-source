@@ -81,8 +81,8 @@
       "last_status": "异常"
     },
     "api.nki.pw": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "api.qishui.com": {
       "consecutive_failures": 0,
@@ -153,8 +153,8 @@
       "last_status": "失效"
     },
     "gc.kxwa.top": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "github.com": {
       "consecutive_failures": 0,
@@ -193,8 +193,8 @@
       "last_status": "异常"
     },
     "music-api.gdstudio.xyz": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "music-dl.sayqz.com": {
       "consecutive_failures": 2,
@@ -330,8 +330,8 @@
     "qdy": "可用",
     "qingliang": "可用",
     "suyin": "可用",
-    "xinghai": "可用",
+    "xinghai": "异常",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-18 05:00"
+  "updated_at": "2026-12-19 05:00"
 }
